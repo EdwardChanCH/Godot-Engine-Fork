@@ -71,7 +71,9 @@ void PhysicsDirectBodyState2DExtension::_bind_methods() {
 	GDVIRTUAL_BIND(_set_transform, "transform");
 	GDVIRTUAL_BIND(_get_transform);
 
+	// Deprecated.
 	GDVIRTUAL_BIND(_get_velocity_at_local_position, "local_position");
+	// TTTODO
 
 	GDVIRTUAL_BIND(_apply_central_impulse, "impulse");
 	GDVIRTUAL_BIND(_apply_impulse, "impulse", "position");

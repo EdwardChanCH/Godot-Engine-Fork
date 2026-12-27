@@ -228,9 +228,15 @@
 			<description>
 			</description>
 		</method>
-		<method name="_get_velocity_at_local_position" qualifiers="virtual required const">
+		<method name="_get_velocity_at_local_position" qualifiers="virtual required const" deprecated="Use [method _get_velocity_at_position] instead.">
 			<return type="Vector3" />
 			<param index="0" name="local_position" type="Vector3" />
+			<description>
+			</description>
+		</method>
+		<method name="_get_velocity_at_position" qualifiers="virtual required const">
+			<return type="Vector3" />
+			<param index="0" name="global_point" type="Vector3" />
 			<description>
 			</description>
 		</method>

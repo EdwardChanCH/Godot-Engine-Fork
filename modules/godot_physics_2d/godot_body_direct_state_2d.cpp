@@ -87,8 +87,14 @@ Transform2D GodotPhysicsDirectBodyState2D::get_transform() const {
 	return body->get_transform();
 }
 
+// Deprecated.
 Vector2 GodotPhysicsDirectBodyState2D::get_velocity_at_local_position(const Vector2 &p_position) const {
 	return body->get_velocity_in_local_point(p_position);
+}
+
+// TTTODO
+Vector2 GodotPhysicsDirectBodyState2D::get_velocity_at_position(const Vector2 &p_position) const {
+	return body->get_velocity_in_local_point(p_position - bs->get_transform().columns[2]);
 }
 
 void GodotPhysicsDirectBodyState2D::apply_central_impulse(const Vector2 &p_impulse) {

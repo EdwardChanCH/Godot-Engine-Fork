@@ -63,7 +63,9 @@ public:
 	EXBIND1(set_transform, const Transform2D &)
 	EXBIND0RC(Transform2D, get_transform)
 
+	// Deprecated.
 	EXBIND1RC(Vector2, get_velocity_at_local_position, const Vector2 &)
+	// TTTODO
 
 	EXBIND1(apply_central_impulse, const Vector2 &)
 	EXBIND1(apply_torque_impulse, real_t)

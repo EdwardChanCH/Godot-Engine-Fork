@@ -65,7 +65,9 @@ public:
 	EXBIND1(set_transform, const Transform3D &)
 	EXBIND0RC(Transform3D, get_transform)
 
+	// Deprecated.
 	EXBIND1RC(Vector3, get_velocity_at_local_position, const Vector3 &)
+	// TTTODO
 
 	EXBIND1(apply_central_impulse, const Vector3 &)
 	EXBIND2(apply_impulse, const Vector3 &, const Vector3 &)
